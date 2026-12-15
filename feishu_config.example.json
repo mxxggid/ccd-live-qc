@@ -1,0 +1,63 @@
+{
+  "app_id": "填写飞书应用App ID",
+  "app_secret": "填写飞书应用App Secret",
+  "app_token": "填写多维表格App Token",
+  "table_id": "填写数据表Table ID",
+  "poll_seconds": 30,
+  "default_duration_minutes": 60,
+  "asr_mode": "hybrid",
+  "scheduler_enabled": true,
+  "auto_start_services": true,
+  "machine_id": "A",
+  "scheduler": {
+    "max_concurrent": 4,
+    "default_sample_minutes": 30,
+    "max_auto_retries": 2
+  },
+  "alert": {
+    "enabled": true,
+    "webhook": "填写飞书群机器人Webhook",
+    "secret": "",
+    "cooldown_seconds": 300,
+    "default_owner": "",
+    "default_recipients": [],
+    "at_all": false
+  },
+  "field_names": {
+    "date": "直播日期",
+    "start_time": "开始时间",
+    "end_time": "结束时间",
+    "room_name": "直播间名称",
+    "live_id": "直播间ID",
+    "live_url": "直播间链接",
+    "asr_mode": "ASR模式",
+    "owner": "负责人",
+    "alert_owner": "预警负责人",
+    "status": "质检状态",
+    "actual_start": "实际开始时间",
+    "actual_end": "实际结束时间",
+    "score": "最终得分",
+    "summary": "扣分摘要",
+    "report_path": "报告路径",
+    "evidence_dir": "证据目录",
+    "error": "错误信息",
+    "evidence_count": "证据片段数",
+    "reconnect_count": "断流重连次数",
+    "audio_score": "音频评分",
+    "visual_score": "画面评分",
+    "live_score": "直播评分",
+    "risk_stats": "风险类型统计",
+    "latest_evidence_summary": "最新证据摘要",
+    "chunk_count": "质检切片数",
+    "visual_issue_count": "视觉问题数",
+    "audio_issue_count": "音频问题数",
+    "latest_evidence_file": "最新证据文件名"
+  },
+  "status_values": {
+    "pending": "待质检",
+    "running": "质检中",
+    "done": "已完成",
+    "error": "异常",
+    "skipped": "已跳过"
+  }
+}
