@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+feishu_config.json
+logs/
+质检输出留存/
+evidence/
+*.xlsx
+*.mp4
+*.flv
+*.pt
+*.exe
+*.zip
+build/
+dist/
