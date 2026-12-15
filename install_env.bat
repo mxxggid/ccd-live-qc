@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title BBP Live QC - Environment Setup
+title Live QC - Environment Setup
 
 python -c "import sys; assert (3,9) <= sys.version_info[:2] < (3,12); assert sys.maxsize > 2**32" >nul 2>&1
 if errorlevel 1 (
@@ -30,7 +30,7 @@ echo [4/4] Running system check...
 if errorlevel 1 goto failed
 
 echo.
-echo SETUP COMPLETED. Run start_bbp.bat.
+echo SETUP COMPLETED. Run start_live_qc.bat.
 pause
 exit /b 0
 

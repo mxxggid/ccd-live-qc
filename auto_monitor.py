@@ -421,7 +421,7 @@ def prepare_haar_cascade_path():
     source = os.path.join(cv2.data.haarcascades, "haarcascade_frontalface_default.xml")
     if not os.path.exists(source):
         return source
-    ascii_dir = os.path.join(tempfile.gettempdir(), "bbp_live_qc_cv2_data")
+    ascii_dir = os.path.join(tempfile.gettempdir(), "live_qc_cv2_data")
     target = os.path.join(ascii_dir, "haarcascade_frontalface_default.xml")
     try:
         os.makedirs(ascii_dir, exist_ok=True)

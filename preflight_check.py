@@ -19,7 +19,7 @@ def check_file(name, required=True):
 
 def main():
     print("=" * 56)
-    print("BBP-智能直播质检系统 - 环境自检")
+    print("智能直播质检系统 - 环境自检")
     print("=" * 56)
     print(f"Python: {sys.version.split()[0]}")
     print(f"系统: {platform.platform()}")
@@ -57,7 +57,6 @@ def main():
         "feishu_client.py",
         "ffmpeg.exe",
         "base.pt",
-        os.path.join("assets", "bbp-logo.png"),
     ):
         passed = check_file(filename) and passed
 

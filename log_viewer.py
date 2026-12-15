@@ -340,7 +340,7 @@ def stop_file_for_manual_log(path):
 class LogViewer(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("CCD-智能直播质检 - 运行日志观察窗口")
+        self.title("智能直播质检 - 运行日志观察窗口")
         self.geometry("1180x760")
         self.minsize(980, 620)
         self.configure(bg="#07111f")
@@ -406,7 +406,7 @@ class LogViewer(tk.Tk):
         header = ttk.Frame(self, padding=(18, 16, 18, 10))
         header.pack(fill="x")
 
-        title = ttk.Label(header, text="CCD-智能直播质检运行监控", font=("Microsoft YaHei UI", 20, "bold"))
+        title = ttk.Label(header, text="智能直播质检运行监控", font=("Microsoft YaHei UI", 20, "bold"))
         title.pack(side="left")
 
         self.summary_label = ttk.Label(header, text="", style="Muted.TLabel", font=("Microsoft YaHei UI", 10))
@@ -773,7 +773,7 @@ class LogViewer(tk.Tk):
         env = os.environ.copy()
         env["PYTHONIOENCODING"] = "utf-8"
         if suppress_log_viewer:
-            env["CCD_LOG_VIEWER_ALREADY_OPEN"] = "1"
+            env["LIVE_QC_LOG_VIEWER_ALREADY_OPEN"] = "1"
         for key in list(env.keys()):
             if key.lower().endswith("proxy"):
                 env.pop(key, None)

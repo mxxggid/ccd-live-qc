@@ -120,7 +120,7 @@ def clear_pid(path):
 
 def ensure_log_viewer_open():
     global LOG_VIEWER_PROCESS
-    if os.environ.get("CCD_LOG_VIEWER_ALREADY_OPEN") == "1":
+    if os.environ.get("LIVE_QC_LOG_VIEWER_ALREADY_OPEN") == "1":
         return
     if not os.path.exists(LOG_VIEWER):
         return

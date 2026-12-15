@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="assets/bbp-logo.png" width="112" alt="BBP">
-  <h1>CCD · 智能直播质检系统</h1>
+  <h1>智能直播质检系统</h1>
   <p><strong>从飞书排播到逐场复盘，让每一条扣分都有迹可查。</strong></p>
   <p>Windows x64　·　Python 3.9–3.11　·　京东直播　·　飞书多维表格</p>
   <a href="#工作流程">工作流程</a>　/　<a href="#首次部署">首次部署</a>　/　<a href="#上线验收">上线验收</a>
@@ -38,7 +37,7 @@ flowchart LR
 
 **1 · 准备运行资源**
 
-从授权交付包复制以下两个文件到仓库根目录。自检会检查两者。下表为 2026-06-24 交付版的 SHA-256。
+从授权交付包复制以下两个文件到仓库根目录。自检会检查两者。下表列出 2026-06-24 交付版文件的 SHA-256 校验值，用于核对文件内容。
 
 | 文件 | 用途 | SHA-256 |
 | --- | --- | --- |
@@ -74,7 +73,7 @@ notepad .\feishu_config.json
 ```powershell
 .\install_env.bat
 .\check_system.bat
-.\start_bbp.bat
+.\start_live_qc.bat
 ```
 
 在日志窗口确认监听服务已启动，必要时点击「启动服务」。打开[本机看板](http://127.0.0.1:8765)查看运行情况。模板默认允许自动启动服务，请在启动前确认测试表与正式排播已隔离。

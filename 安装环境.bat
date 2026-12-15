@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-title BBP直播质检 - 首次安装
+title 直播质检 - 首次安装
 
 set "PY_CMD="
 py -3.9 -c "import sys" >nul 2>&1 && set "PY_CMD=py -3.9"
@@ -36,7 +36,7 @@ echo [4/4] 正在执行系统自检...
 if errorlevel 1 goto :failed
 
 echo.
-echo [完成] 环境安装成功。现在可以双击“启动BBP直播质检系统.bat”。
+echo [完成] 环境安装成功。现在可以双击“启动直播质检系统.bat”。
 pause
 exit /b 0
 

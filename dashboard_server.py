@@ -718,7 +718,7 @@ HTML = r"""<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BBP-智能直播质检系统</title>
+  <title>智能直播质检系统</title>
   <style>
     :root{--bg:#07111f;--panel:#0d1c34;--panel2:#112442;--line:#24466f;--text:#f4f8ff;--muted:#9fb0c7;--blue:#2c76ff;--green:#62ffb1;--yellow:#ffb32c;--red:#ff5b62;--cyan:#5bdcff;--purple:#8f6bff}
     *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 22% 0,#143a73 0,#07111f 34%,#050b14 100%);color:var(--text);font-family:"Microsoft YaHei UI",Arial,sans-serif}
@@ -733,7 +733,7 @@ HTML = r"""<!doctype html>
 <body>
   <main class="page">
     <div class="top">
-      <div class="brand"><div class="logo"><img src="/media?path=assets%2Fbbp-logo.png" alt="BBP"></div><div><h1>BBP-智能直播质检系统</h1><div class="meta" id="meta">正在读取数据...</div></div></div>
+      <div class="brand"><div><h1>智能直播质检系统</h1><div class="meta" id="meta">正在读取数据...</div></div></div>
       <div class="actions"><button class="btn secondary" onclick="loadData()">立即刷新</button><button class="btn" onclick="window.open('/api/dashboard?range=' + encodeURIComponent(currentRange))">查看数据</button></div>
     </div>
     <nav class="range-tabs" aria-label="时间维度">
@@ -746,7 +746,7 @@ HTML = r"""<!doctype html>
     <section class="hero">
       <div class="hero-copy">
         <div class="eyebrow">AI赋能 · 实时守护 · 本地驾驶舱</div>
-        <h2>BBP-智能直播质检系统</h2>
+        <h2>智能直播质检系统</h2>
         <p>7 × 24 小时自动监听直播排播，持续识别直播风险，沉淀证据片段、质检报告和综合评分，让每一场直播都有据可查。</p>
         <div class="caps">
           <div class="cap"><b>实时监控</b><span>到点自动质检</span></div>
@@ -933,16 +933,16 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     existing_pid = read_pid(PID_FILE)
     if existing_pid and existing_pid != os.getpid() and is_pid_running(existing_pid):
-        print(f"CCD dashboard already running: pid={existing_pid}", flush=True)
+        print(f"Live QC dashboard already running: pid={existing_pid}", flush=True)
         return
     if is_dashboard_port_open():
-        print(f"CCD dashboard already running: http://127.0.0.1:{PORT}", flush=True)
+        print(f"Live QC dashboard already running: http://127.0.0.1:{PORT}", flush=True)
         return
     write_pid(PID_FILE)
     atexit.register(clear_pid, PID_FILE)
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     display_host = "127.0.0.1" if HOST in ("0.0.0.0", "::") else HOST
-    print(f"CCD dashboard running: http://{display_host}:{PORT} (bind {HOST})", flush=True)
+    print(f"Live QC dashboard running: http://{display_host}:{PORT} (bind {HOST})", flush=True)
     server.serve_forever()
 
 
